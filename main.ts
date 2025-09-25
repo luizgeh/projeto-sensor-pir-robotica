@@ -25,13 +25,7 @@ function sensorDetected(): boolean
 basic.forever(function () {
     if (sensorDetected())
     {
-        music.play(music.stringPlayable("A B A B", 120), music.PlaybackMode.UntilDone)
+        basic.showIcon(IconNames.No, 0)
+        music.play(music.stringPlayable("C5", 240), music.PlaybackMode.UntilDone)
     }
 })
-
-//Testando som...
-/*input.onLogoEvent(TouchButtonEvent.Touched, function () {
-    basic.forever(function () {
-        music.play(music.stringPlayable("C5", 240), music.PlaybackMode.UntilDone)
-    })
-})*/
